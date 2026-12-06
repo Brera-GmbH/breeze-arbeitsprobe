@@ -1,0 +1,12 @@
+{
+  "datum": "2026-12-10",
+  "haus": "Haus A",
+  "reinigungskraft": { "id": "rk-07", "vorname": "Ana", "sprache": null },
+  "aufgaben": [
+    { "apartment": "101", "kategorie": "Comfy", "art": "Abreise", "naechsteAnreise": "15:00" },
+    { "apartment": "102", "kategorie": "Cosy", "art": "Abreise", "naechsteAnreise": null },
+    { "apartment": "204", "kategorie": "Cosy", "art": "Bleibereinigung", "naechsteAnreise": null },
+    { "apartment": "205", "kategorie": "Amazing", "art": "Bleibereinigung", "hinweis": "Gast wünscht keine Reinigung vor 11 Uhr" },
+    { "apartment": "301", "kategorie": "Comfy", "art": "Abreise", "naechsteAnreise": "12:00", "hinweis": "Early Check-in" }
+  ]
+}
