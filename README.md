@@ -2,6 +2,7 @@
 
 Startpunkt für die Arbeitsprobe bei Brera Serviced Apartments.
 
-- `data/tagesplan.json`: die Aufgaben einer Reinigungskraft für einen Tag (Beispieldaten).
+- [`AUFGABE.md`](AUFGABE.md): die Aufgabe, der Zeitrahmen und die Abgabe. Bitte zuerst lesen.
+- [`data/tagesplan.json`](data/tagesplan.json): der Tagesplan eines Reinigungsteams für einen Tag. Alle Namen und Daten sind erfunden.
 
-Die Aufgabenstellung hast du per Mail bekommen. Ersetze diese README durch deine eigene: wie man die App startet, welche Dienste du nutzt und was passiert, wenn der Sprach- oder KI-Dienst oder das WLAN ausfällt.
+Lege dir über „Use this template“ ein **privates** Repo an und arbeite darin. Ersetze diese README durch deine eigene. Was hineingehört, steht in `AUFGABE.md`.
