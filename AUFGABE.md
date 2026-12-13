@@ -72,7 +72,7 @@ Den Stack wählst du. Bei uns laufen TypeScript und React. Wenn du etwas anderes
 ## Abgabe
 
 1. Leg über „Use this template“ ein **privates** Repo an. Bitte keinen Fork, denn Forks sind öffentlich.
-2. Lade `bjoern-brera` als Collaborator ein.
+2. Lade uns als Collaborator ein. Den GitHub-Account dafür nennen wir dir per Mail.
 3. Nimm ein Video von **höchstens 3 Minuten auf Deutsch** auf. Zeig die App, mach eine Meldung und erkläre eine Entscheidung, auf die du stolz bist, und eine, die du mit mehr Zeit anders treffen würdest.
 4. Antworte bis zur Frist aus unserer Mail mit den Links zu Repo und Video.
 
